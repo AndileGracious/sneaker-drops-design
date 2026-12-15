@@ -1,0 +1,32 @@
+[
+  {
+    "sneakerId": 1,
+    "brand": "Nike",
+    "model": "Air Force 1",
+    "price": 115.00
+  },
+  {
+    "sneakerId": 2,
+    "brand": "Adidas",
+    "model": "Samba",
+    "price": 100.00
+  },
+  {
+    "sneakerId": 3,
+    "brand": "New Balance",
+    "model": "580",
+    "price": 110
+  },
+  {
+    "sneakerId": 4,
+    "brand": "Vans",
+    "model": "Old Skool",
+    "price": 70.00
+  },
+  {
+    "sneakerId": 5,
+    "brand": "Nike",
+    "model": "Dunk Low",
+    "price": 125.00
+  }
+]
