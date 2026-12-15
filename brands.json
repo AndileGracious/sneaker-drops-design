@@ -1,0 +1,38 @@
+[
+  {
+    "brandId": 1,
+    "name": "Nike",
+    "headquarters": {
+      "city": "Beaverton",
+      "country": "United States"
+    }
+  },
+    {
+      "brandId": 2,
+      "name": "Adidas",
+
+      "headquarters": {
+        "city": "Herzogenaurach",
+        "country": "Germany"
+      }
+
+    },
+
+    {
+      "brandId": 3,
+      "name": "New Balance",
+      "headquarters": {
+        "city": "Boston",
+        "country": "United States"
+      }
+    },
+    {
+      "brandId": 4,
+      "name": "Vans",
+      "headquarters": {
+        "city": "Costa Mesa",
+        "country": "United States"
+      }
+    }
+
+]
