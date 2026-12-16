@@ -1,0 +1,7 @@
+Sneaker Drops API Design
+
+GET        / Sneakers         ->  200
+GET        / Sneakers/5       ->  200
+POST       / Sneakers         ->  201
+PUT        / Sneakers/5       ->  200
+DELETE     / Sneakers/5       ->  204
